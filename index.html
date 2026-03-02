@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Anti-Gravity Racing — Experience the next evolution of racing. No wheels, no friction, just pure adrenaline at terminal velocity." />
+  <title>AERO-G | Anti-Gravity Racing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:ital,wght@0,300;0,400;0,600;1,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+
+  <!-- ===== NAV ===== -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">AERO<span>-G</span></div>
+    <ul class="nav-links">
+      <li><a href="#features">MECHANICS</a></li>
+      <li><a href="#vehicles">VEHICLES</a></li>
+      <li><a href="#registry">ENLIST</a></li>
+    </ul>
+    <a href="#registry" class="nav-cta">JOIN LEAGUE</a>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-particles" id="particles"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>SEASON 7 — NOW LIVE
+      </div>
+      <h1 class="hero-headline">
+        DEFY PHYSICS.<br/>
+        <span class="gradient-text">RULE THE TRACK.</span>
+      </h1>
+      <p class="hero-sub">
+        Experience the next evolution of racing.<br/>
+        No wheels, no friction, just pure <em>Anti-Gravity</em> adrenaline.
+      </p>
+      <a href="#registry" class="btn-primary" id="hero-cta">
+        <span class="btn-icon">⚡</span>
+        ENTER THE COCKPIT
+        <div class="btn-glow"></div>
+      </a>
+    </div>
+
+    <div class="hero-ship-wrapper" id="shipWrapper">
+      <div class="ship-glow-ring"></div>
+      <img src="hero_ship.png" alt="Anti-Gravity Racing Ship" class="hero-ship" id="heroShip" />
+      <div class="ship-exhaust">
+        <span></span><span></span><span></span>
+      </div>
+      <div class="ship-scan-line"></div>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat-item">
+        <span class="stat-val">1,200</span>
+        <span class="stat-label">km/h Top Speed</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-val">1.8s</span>
+        <span class="stat-label">0 to Mach 1</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-val">2m</span>
+        <span class="stat-label">Mag-Lev Height</span>
+      </div>
+    </div>
+
+    <div class="scroll-hint">
+      <span>SCROLL TO IGNITE</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURES ===== -->
+  <section class="features" id="features">
+    <div class="section-label">// CORE MECHANICS</div>
+    <h2 class="section-title">ENGINEERED FOR THE<br/><span class="gradient-text">IMPOSSIBLE</span></h2>
+
+    <div class="features-grid">
+
+      <div class="feature-card" data-index="1">
+        <div class="feature-icon-wrap">
+          <div class="feature-icon">🔮</div>
+        </div>
+        <div class="feature-number">01</div>
+        <h3>Zero-G Suspension</h3>
+        <p>Our Mag-Lev technology keeps you 2 meters above the track, eliminating friction for terminal velocity beyond anything mechanically possible.</p>
+        <div class="feature-bar">
+          <div class="feature-bar-fill" style="width:95%"></div>
+        </div>
+        <span class="feature-bar-label">Performance Index: 9.5</span>
+      </div>
+
+      <div class="feature-card" data-index="2">
+        <div class="feature-icon-wrap">
+          <div class="feature-icon">🌀</div>
+        </div>
+        <div class="feature-number">02</div>
+        <h3>360° Omnidirectional Tracks</h3>
+        <p>Floors are optional. Race on walls, ceilings, and through corkscrew portals at Mach speeds. Gravity is just a setting you configure.</p>
+        <div class="feature-bar">
+          <div class="feature-bar-fill" style="width:88%"></div>
+        </div>
+        <span class="feature-bar-label">Performance Index: 8.8</span>
+      </div>
+
+      <div class="feature-card" data-index="3">
+        <div class="feature-icon-wrap">
+          <div class="feature-icon">⚡</div>
+        </div>
+        <div class="feature-number">03</div>
+        <h3>Kinetic Energy Recovery</h3>
+        <p>Harness the power of gravity wells to recharge your plasma thrusters mid-race. Every force becomes your fuel — even the planet's own pull.</p>
+        <div class="feature-bar">
+          <div class="feature-bar-fill" style="width:92%"></div>
+        </div>
+        <span class="feature-bar-label">Performance Index: 9.2</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== VEHICLE SHOWCASE ===== -->
+  <section class="vehicles" id="vehicles">
+    <div class="section-label">// FLEET REGISTRY</div>
+    <h2 class="section-title">CHOOSE YOUR <span class="gradient-text">MACHINE</span></h2>
+    <p class="section-sub">Each chassis is a masterpiece of anti-gravity engineering. Select your weapon.</p>
+
+    <div class="vehicle-showcase">
+      <div class="vehicle-display">
+        <div class="vehicle-glow" id="vehicleGlow"></div>
+        <img class="vehicle-img active" id="vImg0" src="ship_interceptor.png" alt="The Interceptor" />
+        <img class="vehicle-img" id="vImg1" src="ship_juggernaut.png" alt="The Juggernaut" />
+        <img class="vehicle-img" id="vImg2" src="ship_ghost.png" alt="The Ghost" />
+        <div class="vehicle-scan"></div>
+      </div>
+
+      <div class="vehicle-info">
+        <div class="vehicle-tabs">
+          <button class="vtab active" data-v="0" id="vtab0">THE INTERCEPTOR</button>
+          <button class="vtab" data-v="1" id="vtab1">THE JUGGERNAUT</button>
+          <button class="vtab" data-v="2" id="vtab2">THE GHOST</button>
+        </div>
+
+        <div class="vehicle-details" id="vehicleDetails">
+          <!-- Injected by JS -->
+        </div>
+
+        <div class="vehicle-stats-grid" id="vehicleStats">
+          <!-- Injected by JS -->
+        </div>
+
+        <button class="btn-secondary" id="selectShipBtn">SELECT THIS CHASSIS →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PILOT REGISTRY FORM ===== -->
+  <section class="registry" id="registry">
+    <div class="registry-bg"></div>
+    <div class="registry-content">
+      <div class="section-label">// ENLISTMENT PROTOCOL</div>
+      <h2 class="section-title">PILOT <span class="gradient-text">ENLISTMENT</span></h2>
+      <p class="section-sub">Join the elite ranks of the <strong>Aero-G League</strong>. Your cockpit awaits.</p>
+
+      <form class="pilot-form" id="pilotForm" novalidate>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="callsign">CALLSIGN</label>
+            <div class="input-wrapper">
+              <span class="input-icon">✈</span>
+              <input type="text" id="callsign" name="callsign" placeholder="e.g., Maverick_01" autocomplete="off" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="email">NEURAL LINK (EMAIL)</label>
+            <div class="input-wrapper">
+              <span class="input-icon">⚡</span>
+              <input type="email" id="email" name="email" placeholder="Enter your email" required />
+            </div>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="division">DIVISION</label>
+            <div class="input-wrapper select-wrapper">
+              <span class="input-icon">🏴</span>
+              <select id="division" name="division" required>
+                <option value="" disabled selected>Select Division</option>
+                <option value="cadet">Cadet</option>
+                <option value="veteran">Veteran</option>
+                <option value="elite">Elite</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="chassis">PREFERRED CHASSIS</label>
+            <div class="input-wrapper select-wrapper">
+              <span class="input-icon">🚀</span>
+              <select id="chassis" name="chassis" required>
+                <option value="" disabled selected>Select Chassis</option>
+                <option value="plasma">Plasma-Core</option>
+                <option value="ion">Ion-Drive</option>
+                <option value="warp">Warp-Shell</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <button type="submit" class="btn-primary btn-submit" id="submitBtn">
+          <span class="btn-icon">⚡</span>
+          INITIALIZE SYSTEMS
+          <div class="btn-glow"></div>
+        </button>
+
+        <div class="form-success" id="formSuccess">
+          <span class="success-icon">✓</span>
+          <div>
+            <strong>SYSTEMS INITIALIZED</strong><br/>
+            Welcome to the Aero-G League, Pilot. Your cockpit is being configured.
+          </div>
+        </div>
+
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="footer">
+    <div class="footer-grid"></div>
+    <div class="footer-content">
+      <div class="footer-headline">
+        THE GROUND IS FOR<br/>
+        <span class="gradient-text">AMATEURS.</span>
+      </div>
+      <p class="footer-sub">Stay updated on the latest track drops and ship upgrades.</p>
+
+      <div class="footer-links">
+        <a href="#" class="footer-link" id="discord-link">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03z"/></svg>
+          DISCORD
+        </a>
+        <a href="#" class="footer-link" id="twitter-link">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          TWITTER / X
+        </a>
+        <a href="#" class="footer-link" id="leaderboard-link">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zm4.24 16L12 15.45 7.77 18l1.12-4.81-3.73-3.23 4.92-.42L12 5l1.92 4.53 4.92.42-3.73 3.23L16.23 18z"/></svg>
+          GLOBAL LEADERBOARD
+        </a>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-logo">AERO<span>-G</span></div>
+        <p>© 2026 Aero-G Racing League. All rights reserved. The ground is yours to leave behind.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
