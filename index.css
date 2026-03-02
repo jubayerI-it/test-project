@@ -361,33 +361,55 @@ body {
 
 /* Hero stats bar */
 .hero-stats {
-  position: absolute;
-  bottom: 3.5rem;
-  left: 6vw;
-  display: flex;
-  align-items: center;
-  gap: 2.5rem;
+  position: relative;
   z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 0;
+  margin-top: 2.5rem;
+  padding: 1.1rem 1.8rem;
+  background: rgba(0, 245, 255, 0.04);
+  border: 1px solid rgba(0, 245, 255, 0.18);
+  border-radius: 8px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(0,245,255,0.08);
+  clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 0 100%);
 }
-.stat-item { display: flex; flex-direction: column; gap: 0.3rem; }
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 0 1.6rem;
+}
+.stat-item:first-child { padding-left: 0; }
+.stat-item:last-child  { padding-right: 0; }
 .stat-val {
   font-family: var(--font-head);
-  font-size: 1.7rem;
+  font-size: 1.9rem;
   font-weight: 900;
   color: #fff;
   line-height: 1;
+  letter-spacing: 0.02em;
+  text-shadow: 0 0 20px rgba(0, 245, 255, 0.35);
+}
+.stat-val .stat-unit {
+  font-size: 1rem;
+  color: var(--cyan);
+  font-weight: 700;
+  margin-left: 1px;
 }
 .stat-label {
-  font-size: 0.7rem;
-  letter-spacing: 0.12em;
+  font-size: 0.65rem;
+  letter-spacing: 0.15em;
   color: var(--muted);
   text-transform: uppercase;
+  white-space: nowrap;
 }
 .stat-divider {
   width: 1px;
-  height: 40px;
-  background: linear-gradient(to bottom, transparent, var(--cyan), transparent);
-  opacity: 0.4;
+  height: 44px;
+  background: linear-gradient(to bottom, transparent, rgba(0,245,255,0.5), transparent);
+  flex-shrink: 0;
 }
 
 /* scroll hint */
